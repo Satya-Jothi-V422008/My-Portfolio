@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satya Jothi | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#work">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="role">IT Student & Aspiring Software Developer</p>
+            <h1>Hello, I'm <span>Satya Jothi</span></h1>
+            <h2>Welcome to my Portfolio</h2>
+            <p class="hero-description">
+                I am an undergraduate Information Technology student
+                interested in programming, software development and
+                creating meaningful digital experiences.
+            </p>
+            <a href="#about" class="btn">Know More</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/profile.jpg.jpeg" alt="Satya Jothi">
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about-section">
+        <div class="section-container about-container">
+            <div class="about-image">
+                <div class="image-frame">
+                    <div class="about-image-placeholder">
+                        <i class="fas fa-user-graduate"></i>
+                        <p>Information Technology Student</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <h2 class="section-title">About <span>Me</span></h2>
+                <p>
+                    I am currently pursuing my undergraduate degree in
+                    Information Technology at VSB Engineering College,
+                    Karur. I enjoy learning programming concepts and
+                    applying them through practical projects.
+                </p>
+
+                <div class="tabs">
+                    <button class="tab-button active" data-tab="skills">Skills</button>
+                    <button class="tab-button" data-tab="education">Education</button>
+                    <button class="tab-button" data-tab="interests">Interests</button>
+                </div>
+
+                <div class="tab-content active" id="skills">
+                    <div class="tab-item">
+                        <h4>Java</h4>
+                        <p>Currently learning Java programming and problem solving.</p>
+                    </div>
+                    <div class="tab-item">
+                        <h4>Python</h4>
+                        <p>Academic learning and data analytics practice.</p>
+                    </div>
+                    <div class="tab-item">
+                        <h4>Web Development</h4>
+                        <p>Practising HTML, CSS and JavaScript through projects.</p>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="education">
+                    <div class="tab-item">
+                        <h4>Undergraduate</h4>
+                        <p>Information Technology — VSB Engineering College, Karur</p>
+                        <p>Currently pursuing second year.</p>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="interests">
+                    <div class="tab-item">
+                        <h4>Software Development</h4>
+                        <p>Interested in learning how software applications are designed and built.</p>
+                    </div>
+                    <div class="tab-item">
+                        <h4>Problem Solving</h4>
+                        <p>Improving programming logic through coding practice.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+        <div class="section-container">
+            <h2 class="section-title">My <span>Services</span></h2>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3>Web Development</h3>
+                    <p>
+                        Building and learning to create responsive web pages
+                        using HTML, CSS and JavaScript.
+                    </p>
+                    <a href="#work" class="card-link">Learn more <span>→</span></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fab fa-java"></i></div>
+                    <h3>Java Programming</h3>
+                    <p>
+                        Developing Java programming fundamentals and
+                        strengthening problem-solving skills.
+                    </p>
+                    <a href="#work" class="card-link">Learn more <span>→</span></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-chart-bar"></i></div>
+                    <h3>Data Analytics</h3>
+                    <p>
+                        Exploring data analysis concepts and practising
+                        with Python.
+                    </p>
+                    <a href="#work" class="card-link">Learn more <span>→</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Work -->
+    <section id="work" class="section">
+        <div class="section-container">
+            <h2 class="section-title">My <span>Work</span></h2>
+
+            <div class="work-grid">
+                <a class="work-card" href="https://github.com/Satya-Jothi-V422008/Book-RegistrationSystem" target="_blank" rel="noopener">
+                    <img src="images/book-home.png" alt="Book Registration System home page">
+                    <div class="work-overlay">
+                        <h3>Book Registration System</h3>
+                        <p>Home page and user access</p>
+                        <span class="work-arrow">↗</span>
+                    </div>
+                </a>
+
+                <a class="work-card" href="https://github.com/Satya-Jothi-V422008/Book-RegistrationSystem" target="_blank" rel="noopener">
+                    <img src="images/book-dashboard.png" alt="Book Registration System dashboard">
+                    <div class="work-overlay">
+                        <h3>Book Management Dashboard</h3>
+                        <p>Dashboard and book statistics</p>
+                        <span class="work-arrow">↗</span>
+                    </div>
+                </a>
+
+                <a class="work-card" href="https://github.com/Satya-Jothi-V422008/Book-RegistrationSystem" target="_blank" rel="noopener">
+                    <img src="images/book-catalog.png" alt="Book Registration System catalog">
+                    <div class="work-overlay">
+                        <h3>Library Catalog</h3>
+                        <p>Book listing and management</p>
+                        <span class="work-arrow">↗</span>
+                    </div>
+                </a>
+            </div>
+
+            <a href="https://github.com/Satya-Jothi-V422008" target="_blank" rel="noopener" class="btn work-button">See More</a>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+        <div class="section-container">
+            <h2 class="section-title">Contact <span>Me</span></h2>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <p><i class="fas fa-envelope"></i> Add your email address</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Tamil Nadu, India</p>
+
+                    <div class="social-links">
+                        <a href="https://github.com/Satya-Jothi-V422008" target="_blank" rel="noopener" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+
+                    <a href="https://github.com/Satya-Jothi-V422008" target="_blank" rel="noopener" class="btn">Visit GitHub</a>
+                </div>
+
+                <form id="contact-form" class="contact-form">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn">Submit</button>
+                    <p id="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright © 2026 Satya Jothi. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
